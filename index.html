@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Razvan Raducanu, PhD</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="code-container">
+<pre><code>&lt;?php
+class <span class="class-name">Homepage</span>
+{
+    public string $name = "<span class="string">Razvan Raducanu</span>";
+    public string $degree = "<span class="string">PhD</span>";
+    public array $prog_skills = <span class="function">array(</span>
+        "<span class="string">languages</span>"=><span class="function">array(</span>
+            "<span class="string">web</span>"=>array("<span class="string">PHP</span>", "<span class="string">JavaScript</span>", "<span class="string">Python</span>"),
+            "<span class="string">other</span>"=>"<span class="string">C++/C#</span>",
+            ),
+        "<span class="string">Frameworks</span>"=> <span class="function">array(</span>
+            "<span class="string">web</span>"=>array(
+                "<span class="string">php</span>"=>array("<span class="string">CodeIgniter</span>", "<span class="string">Laravel</span>", "<span class="string">CakePHP</span>"),
+                "<span class="string">JavaScript</span>"=>"<span class="string">React</span>",
+                "<span class="string">Python</span>"=>"<span class="string">Django</span>",
+            ),
+            "<span class="string">C++</span>"=>"<span class="string">MFC</span>",
+            ),
+    );
+    public array $db_skills = [
+        "<span class="string">MySQL</span>", "<span class="string">NoSQL</span>", "<span class="string">XML</span>", "<span class="string">MSSQL</span>"
+    ];
+    public array $cybersec_skills = [
+        "<span class="string">Network security</span>", "<span class="string">Pentesting</span>", "<span class="string">IDS/IPS</span>", "<span class="string">Payloads</span>"
+    ];
+
+    public function <span class="function-name">introduce</span>()
+    {
+        return "<span class="string">Welcome to my page!</span>";
+    }
+
+    public function <span class="function-name">courses</span>()
+    {
+        return [
+            <span class="class-name">Web</span>
+                "Docker tutorials" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqktqnY_N40FZy9szSu_iZ5Ty" target="_blank">Youtube</a></span>",
+                "Classical PHP" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkvBIm_LSGoh8sqa5dy1OmN2" target="_blank">Youtube</a></span>",
+                "PHP Security" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqktAd3Olh2UflBsFFsAdo3wB" target="_blank">Youtube</a></span>",
+                "CodeIgniter framework" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkvunQDtVzTZZc86RJ4IaE1s" target="_blank">Youtube</a></span>",
+                "Python Flask" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkvc7vjm5pYoMoF-oDP2Zxj4" target="_blank">Youtube</a></span>",
+                "Symfony framework" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqksbj7vtQEEEeOmvobotxhMJ" target="_blank">Youtube</a></span>",
+                "Zend framework" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqktKTXMWEnqY8L3bgRVLrfX4" target="_blank">Youtube</a></span>",
+                "CakePHP framework" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkvCRC3QNjnA5wg0zDSmBPvB" target="_blank">Youtube</a></span>",
+                "Node.js" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqku6fw8Z2VmK0jiU5JQSAK0D" target="_blank">Youtube</a></span>",
+            <span class="class-name">Database</span>
+                "PHP PDO" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkt_CzzXH3pre6fZYX73hCIy" target="_blank">Youtube</a></span>",
+                "Mongo PHP" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkvvrpYN4QWmwsHEVRvg9ITw" target="_blank">Youtube</a></span>",
+                "XML PHP" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkv7-1mCYk-dl2sVou78o9gc" target="_blank">Youtube</a></span>",
+                "Laravel framework" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkvZXuvfZg5A7ATfU5SxEWbv" target="_blank">Youtube</a></span>",
+            <span class="class-name">Educational software</span>
+                "Geogebra 2D" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkuzEsNZDlhLvgnjTGuYWHT_" target="_blank">Youtube</a></span>",
+                "Geogebra 3D" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqku0qWaknw-tEzgsplS1dLDi" target="_blank">Youtube</a></span>",
+                "Matlab AppDesigner" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkvLt_BRFmSlIMrgIR-E01Kq" target="_blank">Youtube</a></span>",
+            <span class="class-name">Windows programming</span>
+                "MFC C++ Dialog based apps" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqktpyDkCLveGe0hrMMOQueOZ" target="_blank">Youtube</a></span>",
+                "MFC C++ SDI apps" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqktQ5hE89ANxfmHb4WWcO32N" target="_blank">Youtube</a></span>",
+             <span class="class-name">Cyber Security</span>
+                "Pentesting Metasploitable2 in Docker" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkurOSZ2jdBpAXJfoyDvJeKV" target="_blank">Youtube</a></span>",
+                "Arch Linux security" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqktPAgr90KwCWsRA_ZLx6Yg7" target="_blank">Youtube</a></span>",
+                "Linux tutorials" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkuhnSgxnht0fb2lYrOKP3Tm" target="_blank">Youtube</a></span>",
+                "BlackArch tricks" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkuG7f5_WEm7nkvSbH_lxzOi" target="_blank">Youtube</a></span>",
+                "Cyber Security" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqkt8ia7WeEMllB2OOFrCBj08" target="_blank">Youtube</a></span>",
+                "Networking" =&gt; "<span class="string"><a href="https://www.youtube.com/playlist?list=PLpXVhMOKvqku9yZpMOXKLis_Ob_aNazB9" target="_blank">Youtube</a></span>",
+        ];
+    }
+
+    public function <span class="function-name">contact</span>()
+    {
+        return [
+            "email" =&gt; "<span class="string">rrazvan [dot] rraducanu [at] gmail.com</span>",
+            "github" =&gt; "<span class="string"><a href="https://github.com/rrazvanrraducanu" target="_blank">github.com/rrazvanrraducanu</a></span>",
+            "youtube" =&gt; "<span class="string"><a href="https://youtube.com/@rrazvan" target="_blank">youtube.com/@rrazvan</a></span>",
+            "webpage" =&gt; "<span class="string"><a href="https://rrazvanrraducanu.github.io/" target="_blank">rrazvanrraducanu.github.io/</a></span>",
+        ];
+    }
+}
+
+$me = new <span class="class-name">Homepage</span>();
+echo $me-&gt;<span class="function-name">introduce</span>();
+?&gt;</code></pre>
+    </div>
+</body>
+</html>
